@@ -1,4 +1,7 @@
-import dotenv as ev,os
+import os
+
+import dotenv as ev
+
 ev.load_dotenv()
 class sujit :
     def __init__(self,name,age=0):
