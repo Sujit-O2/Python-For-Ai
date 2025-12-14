@@ -1,0 +1,1 @@
+{"error":{"message":"Rate limit reached for model `playai-tts` in organization `org_01k7mkfpq0enysq94j82am5fgs` service tier `on_demand` on tokens per day (TPD): Limit 3600, Used 3589, Requested 19. Please try again in 3m12s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
